@@ -1,0 +1,16 @@
+<root>
+  <car>
+    <mark_id>Toyota</mark_id>
+    <folder_id>123</folder_id>
+    <modification_id>Corolla</modification_id>
+    <body_type>Sedan</body_type>
+    <year>2018</year>
+    <price>750000</price>
+    <vin>JTDKB20U793123456</vin>
+    <url>http://example.com/car/123</url>
+    <images>
+      <image>http://example.com/img.jpg</image>
+    </images>
+    <owners_number>0</owners_number>
+  </car>
+</root>

@@ -5,3 +5,9 @@ jinja2
 slowapi
 redis
 limits
+
+# dev/test deps
+pytest
+httpx
+pytest-asyncio
+
